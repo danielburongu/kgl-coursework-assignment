@@ -52,9 +52,9 @@ if (cleanDealerName.length >= 2 && cleanDealerName !== "") {
   console.log("Invalid dealer name");
 }
 
-// ================================
+// ==================================
 // Business Rules
-// ================================
+// ==================================
 let userRole = "Sales Agent";
 let procurementTonnage = 1500;
 let produceType = "Beans";
